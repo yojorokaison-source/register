@@ -1,0 +1,28 @@
+{
+    "title": "ZuielSMP",
+    "description": "ZuielSMP Minecraft Server",
+    "domain": "creepers.lol",
+    "subdomain": "zuielsmp",
+
+    "country_code": "IN",
+    
+    "owner": {
+        "github_user": "yojorokaison-source",
+        "email": "yojorokaison@gmail.com"
+    },
+
+    "record": {
+        "A": [ "20.193.250.145" ],
+        "SRV": [
+            {
+                "content": "_minecraft._tcp",
+                "name": "@",
+                "priority": 0,
+                "weight": 5,
+                "port": 19163,
+                "target": "zuielsmp.creepers.lol"
+            }
+        ]
+    },
+    "proxy": false
+}
